@@ -22,8 +22,7 @@ foreach my $line (@files) {
 			say ".$topLevel";
 			say "[%collapsible]\n====";
 		}
-		#say "* link:$line\[$3]";
-		say "* [[$3]]";
+		say "* xref:/$line\[$3]";
 	} else {
 		warn "UNMATCHED -- $line";
 	}
