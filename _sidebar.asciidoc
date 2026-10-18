@@ -1,67 +1,67 @@
 .core
 [%collapsible]
 ====
-* link:core/core:compat.md[core:compat]
-* link:core/core:args.md[core:args]
-* link:core/core:lib.md[core:lib]
+* [[core:compat]]
+* [[core:args]]
+* [[core:lib]]
 ====
 
 .data
 [%collapsible]
 ====
-* link:data/data:types.md[data:types]
-* link:data/data:random.md[data:random]
-* link:data/text/data:text.md[data:text]
-* link:data/text/data:text:md.md[data:text:md]
-* link:data/data:json.md[data:json]
-* link:data/data:media.md[data:media]
-* link:data/data:time.md[data:time]
+* [[data:types]]
+* [[data:random]]
+* [[data:text]]
+* [[data:text:md]]
+* [[data:json]]
+* [[data:media]]
+* [[data:time]]
 ====
 
 .dev
 [%collapsible]
 ====
-* link:dev/dev:repl.md[dev:repl]
-* link:dev/dev:debug.md[dev:debug]
-* link:dev/dev:git.md[dev:git]
-* link:dev/dev:sql.md[dev:sql]
+* [[dev:repl]]
+* [[dev:debug]]
+* [[dev:git]]
+* [[dev:sql]]
 ====
 
 .net
 [%collapsible]
 ====
-* link:net/net.md[net]
+* [[net]]
 ====
 
 .system
 [%collapsible]
 ====
-* link:system/system.md[system]
-* link:system/system:install.md[system:install]
-* link:system/system:xdg.md[system:xdg]
-* link:system/system:files.md[system:files]
-* link:system/system:creds.md[system:creds]
+* [[system]]
+* [[system:install]]
+* [[system:xdg]]
+* [[system:files]]
+* [[system:creds]]
 ====
 
 .util
 [%collapsible]
 ====
-* link:util/util:dirstack.md[util:dirstack]
-* link:util/util:perf.md[util:perf]
-* link:util/util:async.md[util:async]
-* link:util/util:complete.md[util:complete]
-* link:util/util:ui.md[util:ui]
-* link:util/util:test.md[util:test]
+* [[util:dirstack]]
+* [[util:perf]]
+* [[util:async]]
+* [[util:complete]]
+* [[util:ui]]
+* [[util:test]]
 ====
 
 .workflow
 [%collapsible]
 ====
-* link:workflow/workflow.md[workflow]
-* link:workflow/search/workflow:search.md[workflow:search]
-* link:workflow/docs/workflow:docs:docgen.md[workflow:docs:docgen]
-* link:workflow/docs/workflow:docs:readme_dir_structure.md[workflow:docs:readme_dir_structure]
-* link:workflow/workflow:tools.md[workflow:tools]
-* link:workflow/workflow:repos.md[workflow:repos]
+* [[workflow]]
+* [[workflow:search]]
+* [[workflow:docs:docgen]]
+* [[workflow:docs:readme_dir_structure]]
+* [[workflow:tools]]
+* [[workflow:repos]]
 ====
 

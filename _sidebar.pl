@@ -6,7 +6,7 @@ use strict;
 use warnings;
 
 my $matchFound;
-my $topLevel;
+my $topLevel = "";
 
 my @files = `find */ -name '*.md'`;
 
@@ -22,7 +22,8 @@ foreach my $line (@files) {
 			say ".$topLevel";
 			say "[%collapsible]\n====";
 		}
-		say "* link:$line\[$3]";
+		#say "* link:$line\[$3]";
+		say "* [[$3]]";
 	} else {
 		warn "UNMATCHED -- $line";
 	}
