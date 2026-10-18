@@ -2,6 +2,7 @@
 
 use feature qw(say);
 use feature qw(declared_refs);
+use URI::Escape;
 use strict;
 use warnings;
 
@@ -23,13 +24,9 @@ foreach my $line (@files) {
 			say ".$topLevel";
 			say "[%collapsible]\n====";
 		}
-		my $title = $3 =~ s/:/\\:/gr;
-		say "* xref:$title\[$title]";
-		say "* link:$title\[$title]";
-		say "* xref:$path\[$title]";
-		say "* link:$path\[$title]";
-		say "* link:$title.md[$title]";
-		say "* xref:$title.md[$title]";
+		my $link = uri_escape $3;
+		say "* xref:$link\[$3]";
+		say "* link:$link\[$3]";
 	} else {
 		warn "UNMATCHED -- $line";
 	}
