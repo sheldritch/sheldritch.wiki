@@ -1,67 +1,67 @@
 .core
 [%collapsible]
 ====
-* xref:core/core:compat.md[core:compat]
-* xref:core/core:args.md[core:args]
-* xref:core/core:lib.md[core:lib]
+* xref:core:compat[core:compat]
+* xref:core:args[core:args]
+* xref:core:lib[core:lib]
 ====
 
 .data
 [%collapsible]
 ====
-* xref:data/data:types.md[data:types]
-* xref:data/data:random.md[data:random]
-* xref:data/text/data:text.md[data:text]
-* xref:data/text/data:text:md.md[data:text:md]
-* xref:data/data:json.md[data:json]
-* xref:data/data:media.md[data:media]
-* xref:data/data:time.md[data:time]
+* xref:data:types[data:types]
+* xref:data:random[data:random]
+* xref:data:text[data:text]
+* xref:data:text:md[data:text:md]
+* xref:data:json[data:json]
+* xref:data:media[data:media]
+* xref:data:time[data:time]
 ====
 
 .dev
 [%collapsible]
 ====
-* xref:dev/dev:repl.md[dev:repl]
-* xref:dev/dev:debug.md[dev:debug]
-* xref:dev/dev:git.md[dev:git]
-* xref:dev/dev:sql.md[dev:sql]
+* xref:dev:repl[dev:repl]
+* xref:dev:debug[dev:debug]
+* xref:dev:git[dev:git]
+* xref:dev:sql[dev:sql]
 ====
 
 .net
 [%collapsible]
 ====
-* xref:net/net.md[net]
+* xref:net[net]
 ====
 
 .system
 [%collapsible]
 ====
-* xref:system/system.md[system]
-* xref:system/system:install.md[system:install]
-* xref:system/system:xdg.md[system:xdg]
-* xref:system/system:files.md[system:files]
-* xref:system/system:creds.md[system:creds]
+* xref:system[system]
+* xref:system:install[system:install]
+* xref:system:xdg[system:xdg]
+* xref:system:files[system:files]
+* xref:system:creds[system:creds]
 ====
 
 .util
 [%collapsible]
 ====
-* xref:util/util:dirstack.md[util:dirstack]
-* xref:util/util:perf.md[util:perf]
-* xref:util/util:async.md[util:async]
-* xref:util/util:complete.md[util:complete]
-* xref:util/util:ui.md[util:ui]
-* xref:util/util:test.md[util:test]
+* xref:util:dirstack[util:dirstack]
+* xref:util:perf[util:perf]
+* xref:util:async[util:async]
+* xref:util:complete[util:complete]
+* xref:util:ui[util:ui]
+* xref:util:test[util:test]
 ====
 
 .workflow
 [%collapsible]
 ====
-* xref:workflow/workflow.md[workflow]
-* xref:workflow/search/workflow:search.md[workflow:search]
-* xref:workflow/docs/workflow:docs:docgen.md[workflow:docs:docgen]
-* xref:workflow/docs/workflow:docs:readme_dir_structure.md[workflow:docs:readme_dir_structure]
-* xref:workflow/workflow:tools.md[workflow:tools]
-* xref:workflow/workflow:repos.md[workflow:repos]
+* xref:workflow[workflow]
+* xref:workflow:search[workflow:search]
+* xref:workflow:docs:docgen[workflow:docs:docgen]
+* xref:workflow:docs:readme_dir_structure[workflow:docs:readme_dir_structure]
+* xref:workflow:tools[workflow:tools]
+* xref:workflow:repos[workflow:repos]
 ====
 
