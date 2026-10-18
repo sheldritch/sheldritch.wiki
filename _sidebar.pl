@@ -11,9 +11,10 @@ my $topLevel = "";
 my @files = `find */ -name '*.md'`;
 
 foreach my $line (@files) {
+	chomp($line);
+	my $path = $line =~ s/\.md$//r;
 	if ($line =~ /(.*?)\/(.*\/)*(.*?)\.md/) {
 		$matchFound = 1;
-		chomp($line);
 
 		if ($1 ne $topLevel) {
 			# close last top level
@@ -22,10 +23,12 @@ foreach my $line (@files) {
 			say ".$topLevel";
 			say "[%collapsible]\n====";
 		}
-		say "* xref:$3.md[$3]";
+		say "* xref:$3\[$3]";
+		say "* link:$3\[$3]";
+		say "* xref:$path\[$3]";
+		say "* link:$path\[$3]";
 		say "* link:$3.md[$3]";
-		say "* <<$3>>";
-		say "* <<$3.md>>";
+		say "* xref:$3.md[$3]";
 	} else {
 		warn "UNMATCHED -- $line";
 	}
