@@ -2,66 +2,162 @@
 [%collapsible]
 ====
 * xref:core:compat.md[core:compat]
+* link:core:compat.md[core:compat]
+* <<core:compat>>
+* <<core:compat.md>>
 * xref:core:args.md[core:args]
+* link:core:args.md[core:args]
+* <<core:args>>
+* <<core:args.md>>
 * xref:core:lib.md[core:lib]
+* link:core:lib.md[core:lib]
+* <<core:lib>>
+* <<core:lib.md>>
 ====
 
 .data
 [%collapsible]
 ====
 * xref:data:types.md[data:types]
+* link:data:types.md[data:types]
+* <<data:types>>
+* <<data:types.md>>
 * xref:data:random.md[data:random]
+* link:data:random.md[data:random]
+* <<data:random>>
+* <<data:random.md>>
 * xref:data:text.md[data:text]
+* link:data:text.md[data:text]
+* <<data:text>>
+* <<data:text.md>>
 * xref:data:text:md.md[data:text:md]
+* link:data:text:md.md[data:text:md]
+* <<data:text:md>>
+* <<data:text:md.md>>
 * xref:data:json.md[data:json]
+* link:data:json.md[data:json]
+* <<data:json>>
+* <<data:json.md>>
 * xref:data:media.md[data:media]
+* link:data:media.md[data:media]
+* <<data:media>>
+* <<data:media.md>>
 * xref:data:time.md[data:time]
+* link:data:time.md[data:time]
+* <<data:time>>
+* <<data:time.md>>
 ====
 
 .dev
 [%collapsible]
 ====
 * xref:dev:repl.md[dev:repl]
+* link:dev:repl.md[dev:repl]
+* <<dev:repl>>
+* <<dev:repl.md>>
 * xref:dev:debug.md[dev:debug]
+* link:dev:debug.md[dev:debug]
+* <<dev:debug>>
+* <<dev:debug.md>>
 * xref:dev:git.md[dev:git]
+* link:dev:git.md[dev:git]
+* <<dev:git>>
+* <<dev:git.md>>
 * xref:dev:sql.md[dev:sql]
+* link:dev:sql.md[dev:sql]
+* <<dev:sql>>
+* <<dev:sql.md>>
 ====
 
 .net
 [%collapsible]
 ====
 * xref:net.md[net]
+* link:net.md[net]
+* <<net>>
+* <<net.md>>
 ====
 
 .system
 [%collapsible]
 ====
 * xref:system.md[system]
+* link:system.md[system]
+* <<system>>
+* <<system.md>>
 * xref:system:install.md[system:install]
+* link:system:install.md[system:install]
+* <<system:install>>
+* <<system:install.md>>
 * xref:system:xdg.md[system:xdg]
+* link:system:xdg.md[system:xdg]
+* <<system:xdg>>
+* <<system:xdg.md>>
 * xref:system:files.md[system:files]
+* link:system:files.md[system:files]
+* <<system:files>>
+* <<system:files.md>>
 * xref:system:creds.md[system:creds]
+* link:system:creds.md[system:creds]
+* <<system:creds>>
+* <<system:creds.md>>
 ====
 
 .util
 [%collapsible]
 ====
 * xref:util:dirstack.md[util:dirstack]
+* link:util:dirstack.md[util:dirstack]
+* <<util:dirstack>>
+* <<util:dirstack.md>>
 * xref:util:perf.md[util:perf]
+* link:util:perf.md[util:perf]
+* <<util:perf>>
+* <<util:perf.md>>
 * xref:util:async.md[util:async]
+* link:util:async.md[util:async]
+* <<util:async>>
+* <<util:async.md>>
 * xref:util:complete.md[util:complete]
+* link:util:complete.md[util:complete]
+* <<util:complete>>
+* <<util:complete.md>>
 * xref:util:ui.md[util:ui]
+* link:util:ui.md[util:ui]
+* <<util:ui>>
+* <<util:ui.md>>
 * xref:util:test.md[util:test]
+* link:util:test.md[util:test]
+* <<util:test>>
+* <<util:test.md>>
 ====
 
 .workflow
 [%collapsible]
 ====
 * xref:workflow.md[workflow]
+* link:workflow.md[workflow]
+* <<workflow>>
+* <<workflow.md>>
 * xref:workflow:search.md[workflow:search]
+* link:workflow:search.md[workflow:search]
+* <<workflow:search>>
+* <<workflow:search.md>>
 * xref:workflow:docs:docgen.md[workflow:docs:docgen]
+* link:workflow:docs:docgen.md[workflow:docs:docgen]
+* <<workflow:docs:docgen>>
+* <<workflow:docs:docgen.md>>
 * xref:workflow:docs:readme_dir_structure.md[workflow:docs:readme_dir_structure]
+* link:workflow:docs:readme_dir_structure.md[workflow:docs:readme_dir_structure]
+* <<workflow:docs:readme_dir_structure>>
+* <<workflow:docs:readme_dir_structure.md>>
 * xref:workflow:tools.md[workflow:tools]
+* link:workflow:tools.md[workflow:tools]
+* <<workflow:tools>>
+* <<workflow:tools.md>>
 * xref:workflow:repos.md[workflow:repos]
+* link:workflow:repos.md[workflow:repos]
+* <<workflow:repos>>
+* <<workflow:repos.md>>
 ====
 

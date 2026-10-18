@@ -23,6 +23,9 @@ foreach my $line (@files) {
 			say "[%collapsible]\n====";
 		}
 		say "* xref:$3.md[$3]";
+		say "* link:$3.md[$3]";
+		say "* <<$3>>";
+		say "* <<$3.md>>";
 	} else {
 		warn "UNMATCHED -- $line";
 	}
