@@ -23,12 +23,13 @@ foreach my $line (@files) {
 			say ".$topLevel";
 			say "[%collapsible]\n====";
 		}
-		say "* xref:$3\[$3]";
-		say "* link:$3\[$3]";
-		say "* xref:$path\[$3]";
-		say "* link:$path\[$3]";
-		say "* link:$3.md[$3]";
-		say "* xref:$3.md[$3]";
+		my $title = $3 =~ s/:/\\:/gr;
+		say "* xref:$title\[$title]";
+		say "* link:$title\[$title]";
+		say "* xref:$path\[$title]";
+		say "* link:$path\[$title]";
+		say "* link:$title.md[$title]";
+		say "* xref:$title.md[$title]";
 	} else {
 		warn "UNMATCHED -- $line";
 	}
