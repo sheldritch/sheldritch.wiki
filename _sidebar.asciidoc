@@ -1,67 +1,67 @@
 .core
 [%collapsible]
 ====
-* xref:core:compat[core:compat]
-* xref:core:args[core:args]
-* xref:core:lib[core:lib]
+* xref:core:compat.md[core:compat]
+* xref:core:args.md[core:args]
+* xref:core:lib.md[core:lib]
 ====
 
 .data
 [%collapsible]
 ====
-* xref:data:types[data:types]
-* xref:data:random[data:random]
-* xref:data:text[data:text]
-* xref:data:text:md[data:text:md]
-* xref:data:json[data:json]
-* xref:data:media[data:media]
-* xref:data:time[data:time]
+* xref:data:types.md[data:types]
+* xref:data:random.md[data:random]
+* xref:data:text.md[data:text]
+* xref:data:text:md.md[data:text:md]
+* xref:data:json.md[data:json]
+* xref:data:media.md[data:media]
+* xref:data:time.md[data:time]
 ====
 
 .dev
 [%collapsible]
 ====
-* xref:dev:repl[dev:repl]
-* xref:dev:debug[dev:debug]
-* xref:dev:git[dev:git]
-* xref:dev:sql[dev:sql]
+* xref:dev:repl.md[dev:repl]
+* xref:dev:debug.md[dev:debug]
+* xref:dev:git.md[dev:git]
+* xref:dev:sql.md[dev:sql]
 ====
 
 .net
 [%collapsible]
 ====
-* xref:net[net]
+* xref:net.md[net]
 ====
 
 .system
 [%collapsible]
 ====
-* xref:system[system]
-* xref:system:install[system:install]
-* xref:system:xdg[system:xdg]
-* xref:system:files[system:files]
-* xref:system:creds[system:creds]
+* xref:system.md[system]
+* xref:system:install.md[system:install]
+* xref:system:xdg.md[system:xdg]
+* xref:system:files.md[system:files]
+* xref:system:creds.md[system:creds]
 ====
 
 .util
 [%collapsible]
 ====
-* xref:util:dirstack[util:dirstack]
-* xref:util:perf[util:perf]
-* xref:util:async[util:async]
-* xref:util:complete[util:complete]
-* xref:util:ui[util:ui]
-* xref:util:test[util:test]
+* xref:util:dirstack.md[util:dirstack]
+* xref:util:perf.md[util:perf]
+* xref:util:async.md[util:async]
+* xref:util:complete.md[util:complete]
+* xref:util:ui.md[util:ui]
+* xref:util:test.md[util:test]
 ====
 
 .workflow
 [%collapsible]
 ====
-* xref:workflow[workflow]
-* xref:workflow:search[workflow:search]
-* xref:workflow:docs:docgen[workflow:docs:docgen]
-* xref:workflow:docs:readme_dir_structure[workflow:docs:readme_dir_structure]
-* xref:workflow:tools[workflow:tools]
-* xref:workflow:repos[workflow:repos]
+* xref:workflow.md[workflow]
+* xref:workflow:search.md[workflow:search]
+* xref:workflow:docs:docgen.md[workflow:docs:docgen]
+* xref:workflow:docs:readme_dir_structure.md[workflow:docs:readme_dir_structure]
+* xref:workflow:tools.md[workflow:tools]
+* xref:workflow:repos.md[workflow:repos]
 ====
 
