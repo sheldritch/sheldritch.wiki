@@ -1,99 +1,67 @@
 .core
 [%collapsible]
 ====
-* xref:core%3Acompat[core:compat]
 * link:core%3Acompat[core:compat]
-* xref:core%3Aargs[core:args]
 * link:core%3Aargs[core:args]
-* xref:core%3Alib[core:lib]
 * link:core%3Alib[core:lib]
 ====
 
 .data
 [%collapsible]
 ====
-* xref:data%3Atypes[data:types]
 * link:data%3Atypes[data:types]
-* xref:data%3Arandom[data:random]
 * link:data%3Arandom[data:random]
-* xref:data%3Atext[data:text]
 * link:data%3Atext[data:text]
-* xref:data%3Atext%3Amd[data:text:md]
 * link:data%3Atext%3Amd[data:text:md]
-* xref:data%3Ajson[data:json]
 * link:data%3Ajson[data:json]
-* xref:data%3Amedia[data:media]
 * link:data%3Amedia[data:media]
-* xref:data%3Atime[data:time]
 * link:data%3Atime[data:time]
 ====
 
 .dev
 [%collapsible]
 ====
-* xref:dev%3Arepl[dev:repl]
 * link:dev%3Arepl[dev:repl]
-* xref:dev%3Adebug[dev:debug]
 * link:dev%3Adebug[dev:debug]
-* xref:dev%3Agit[dev:git]
 * link:dev%3Agit[dev:git]
-* xref:dev%3Asql[dev:sql]
 * link:dev%3Asql[dev:sql]
 ====
 
 .net
 [%collapsible]
 ====
-* xref:net[net]
 * link:net[net]
 ====
 
 .system
 [%collapsible]
 ====
-* xref:system[system]
 * link:system[system]
-* xref:system%3Ainstall[system:install]
 * link:system%3Ainstall[system:install]
-* xref:system%3Axdg[system:xdg]
 * link:system%3Axdg[system:xdg]
-* xref:system%3Afiles[system:files]
 * link:system%3Afiles[system:files]
-* xref:system%3Acreds[system:creds]
 * link:system%3Acreds[system:creds]
 ====
 
 .util
 [%collapsible]
 ====
-* xref:util%3Adirstack[util:dirstack]
 * link:util%3Adirstack[util:dirstack]
-* xref:util%3Aperf[util:perf]
 * link:util%3Aperf[util:perf]
-* xref:util%3Aasync[util:async]
 * link:util%3Aasync[util:async]
-* xref:util%3Acomplete[util:complete]
 * link:util%3Acomplete[util:complete]
-* xref:util%3Aui[util:ui]
 * link:util%3Aui[util:ui]
-* xref:util%3Atest[util:test]
 * link:util%3Atest[util:test]
 ====
 
 .workflow
 [%collapsible]
 ====
-* xref:workflow[workflow]
 * link:workflow[workflow]
-* xref:workflow%3Asearch[workflow:search]
 * link:workflow%3Asearch[workflow:search]
-* xref:workflow%3Adocs%3Adocgen[workflow:docs:docgen]
 * link:workflow%3Adocs%3Adocgen[workflow:docs:docgen]
-* xref:workflow%3Adocs%3Areadme_dir_structure[workflow:docs:readme_dir_structure]
 * link:workflow%3Adocs%3Areadme_dir_structure[workflow:docs:readme_dir_structure]
-* xref:workflow%3Atools[workflow:tools]
 * link:workflow%3Atools[workflow:tools]
-* xref:workflow%3Arepos[workflow:repos]
 * link:workflow%3Arepos[workflow:repos]
 ====
 

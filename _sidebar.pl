@@ -18,14 +18,13 @@ foreach my $line (@files) {
 		$matchFound = 1;
 
 		if ($1 ne $topLevel) {
-			# close last top level
+			# close previous top level
 			say "====\n" if ($topLevel);
 			$topLevel = $1;
 			say ".$topLevel";
 			say "[%collapsible]\n====";
 		}
 		my $link = uri_escape $3;
-		say "* xref:$link\[$3]";
 		say "* link:$link\[$3]";
 	} else {
 		warn "UNMATCHED -- $line";
